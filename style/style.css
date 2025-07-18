@@ -1,81 +1,102 @@
-@import url("https://raw.githubusercontent.com/ed-main/ed-main.github.io/master/cssfiles/main_code_1.css");
-@import url("https://raw.githubusercontent.com/ed-main/ed-main.github.io/master/cssfiles/main_code_2.css");
-@import url("https://raw.githubusercontent.com/ed-main/ed-main.github.io/master/cssfiles/main_code_3.css");
-@import url("https://raw.githubusercontent.com/ed-main/ed-main.github.io/master/cssfiles/main_code_4mob.css");
-.p-profiles .profile-head[data-user-id = "2727"] .c-brief:before {
-
-body:after {
-  background-image: url(https://img3.akspic.ru/crops/2/0/8/7/6/167802/167802-tsvetok-belye-rastenie-prut-drevesina-1920x1080.jpg);
+/* --- ОБЩИЕ НАСТРОЙКИ --- */
+body {
+  background: #111; /* Тёмный фон сайта */
+  color: #eee; /* Светлый цвет текста */
+  font-family: "Segoe UI", sans-serif; /* Базовый шрифт */
 }
 
-.l-footer:after {
-  content: "*Amaranth Universe*";
+/* --- ФОН САЙТА --- */
+body::before {
+  content: ""; /* Псевдоэлемент для фона */
+  position: fixed; /* Фиксированное позиционирование */
+  top: 0; left: 0; width: 100%; height: 100%; /* На весь экран */
+  background: url("https://i.imgur.com/your-bg.jpg") center/cover no-repeat; /* Картинка на фоне */
+  z-index: -1; /* Поместить за контент */
+  opacity: 0.4; /* Прозрачность фона */
 }
 
-@media screen and (min-width: 1px) {
-  .correct-mob-version {
-    color: normal;
-  }
+/* --- СТРАНИЦА И КАРКАС --- */
+.l-page {
+  background: rgba(0, 0, 0, 0.6); /* Полупрозрачный фон главного контейнера */
+  border-radius: 10px; /* Скруглённые углы */
+  padding: 20px; /* Внутренние отступы */
 }
 
-.booody {
-  color: #fff;
+/* --- ШАПКА --- */
+.header {
+  background: rgba(0, 0, 0, 0.7); /* Прозрачная шапка */
+  color: #fff; /* Белый текст */
 }
 
-@media screen and (min-width: 1px) {
-  :root {
-    --white-color: 0, 0, 0;
-    --light-color: 0, 0, 0;
-    --dark-color: 0, 0, 0;
-    --bright-color: 23, 20, 35;
-    --dull-color: 198, 85, 11;
-    --input-color: 198, 85, 11;
-    --hover-bottoms-1: 11, 13, 77;
-    --buttoms-color: 43, 35, 109;
-    --hover-buttoms-2: 239, 90, 209;
-    --very-high-rating: 95, 134, 250;
-    --high-rating: 251, 94, 184;
-    --average-rating: 95, 134, 250;
-    --small-rating: 176, 250, 95;
-    --time-filled: 21, 26, 60;
-    --time-empty: 197, 201, 235;
-    --anime-inprocess: 147, 184, 253;
-    --anime-complete: 255, 91, 173;
-    --manga-inprocess: 85, 247, 62;
-    --manga-complete: 251, 181, 102;
-    --hover-color: 51, 49, 125;
-    --shadows-color: 251, 74, 158;
-    --block-color: 49, 42, 77;
-    --menu-back: 255, 168, 212;
-    --nick-cover: 255, 122, 171;
-    --popup-color: 122, 131, 207;
-    --hundred: 1;
-  }
-}
-/* Для Firefox - задаём цвет бегунка и дорожки */
-* {
-  scrollbar-width: thin; /* тонкий скроллбар */
-  scrollbar-color: #ffbdde #ffe6f0; /* бегунок - ярко-розовый, дорожка - светло-розовая */
+/* --- МЕНЮ ВЕРХНЕЕ --- */
+.menu-top {
+  background: rgba(20, 20, 20, 0.9); /* Тёмный фон меню */
 }
 
-/* Для Chrome, Edge, Safari - стилизация через WebKit-псевдоэлементы */
-*::-webkit-scrollbar {
-  width: 12px; /* ширина вертикального скроллбара */
-  height: 12px; /* высота горизонтального скроллбара */
+.menu-top a {
+  color: #ccc !important; /* Цвет ссылок в меню */
 }
 
-*::-webkit-scrollbar-track {
-  background: #ffe6f0; /* светло-розовый фон дорожки */
+.menu-top a:hover {
+  color: #00bfff !important; /* При наведении — ярко-голубой */
 }
 
-*::-webkit-scrollbar-thumb {
-  background-color: #ff69b4; /* ярко-розовый бегунок */
-  border-radius: 10px; /* скругление бегунка */
-  border: 3px solid #ffe6f0; /* отступ вокруг бегунка, совпадает с цветом дорожки */
+/* --- ССЫЛКИ --- */
+a {
+  color: #00bfff !important; /* Основной цвет ссылок */
+  transition: 0.2s ease; /* Плавное наведение */
 }
 
-/* При наведении можно сделать бегунок чуть темнее */
-*::-webkit-scrollbar-thumb:hover {
-  background-color: #e055a0;
+a:hover {
+  color: #1e90ff !important; /* При наведении — другой оттенок */
 }
+
+/* --- КАРТОЧКИ КАТАЛОГА --- */
+.b-catalog_entry {
+  background: rgba(255, 255, 255, 0.05); /* Прозрачная карточка */
+  border: 1px solid rgba(255, 255, 255, 0.1); /* Рамка */
+  border-radius: 10px; /* Скругление */
+  transition: transform 0.3s ease; /* Анимация при наведении */
+}
+
+.b-catalog_entry:hover {
+  transform: scale(1.02); /* Увеличение при наведении */
+}
+
+/* --- ПРОФИЛЬ --- */
+.profile-head {
+  background: rgba(255, 255, 255, 0.05); /* Фон профиля */
+  border-radius: 8px; /* Скругления */
+  padding: 10px; /* Отступы */
+}
+
+/* --- КОММЕНТАРИИ --- */
+.b-comment {
+  background-color: rgba(255, 255, 255, 0.05); /* Прозрачный фон */
+  padding: 10px; /* Отступ */
+  margin-bottom: 10px; /* Отступ между комментариями */
+  border-radius: 6px; /* Скругления */
+}
+
+/* --- ФУТЕР --- */
+.l-footer {
+  background: rgba(0, 0, 0, 0.8); /* Прозрачный фон */
+  color: #aaa !important; /* Светло-серый текст */
+  font-size: 12px; /* Размер шрифта */
+  text-align: center; /* Центровка */
+  padding: 10px;
+}
+
+/* --- СКРОЛЛБАР --- */
+::-webkit-scrollbar {
+  width: 10px; /* Ширина полосы прокрутки */
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.3); /* Трек скроллбара */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #00bfff; /* Цвет бегунка */
+  border-radius: 5px; /* Скругление */
 }
