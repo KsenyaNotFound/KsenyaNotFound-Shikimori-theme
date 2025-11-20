@@ -1,1 +1,1 @@
-https://kellysparkle.github.io/YamiHibanaShikiTheme.github.io/
+https://ksenyanotfound.github.io/YamiHibanaShikiTheme.github.io/
